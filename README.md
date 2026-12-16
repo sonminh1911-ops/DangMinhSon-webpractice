@@ -2,13 +2,13 @@
 
 ## Thành viên nhóm
 
-| STT | Họ và tên | MSSV 
-|---|---|---|---|
-| 1 | Đặng Minh Sơn | 225002033 | 
-| 2 | [Nguyễn Đăng Lâm] | [225002006] | 
-| 3 | [Lê Tùng Dương] | [225001982] |
-| 3 | [Nguyễn Đắc Tùng] | [225002053] |
-| 3 | [Khuất Hằng Phương] | [225002025] |
+| Mã sinh viên | Họ và tên |
+|---|---|
+| 225002006 | Nguyễn Đăng Lâm |
+| 225002033 | Đặng Minh Sơn |
+| 225002053 | Nguyễn Đắc Tùng |
+| 225001982 | Lê Tùng Dương |
+| 225002025 | Khuất Hằng Phương |
 
 
 ## Giới thiệu đề tài
