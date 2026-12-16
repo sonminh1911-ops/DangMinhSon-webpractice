@@ -23,7 +23,7 @@ $duAn = [
         "ten"  => "Hệ thống quản lý khóa học và đăng ký học phần",
         "loai" => "Dự án nhóm",
         "moTa" => "Phần mình phụ trách: [ví dụ: trang đăng ký học phần và kết nối cơ sở dữ liệu].",
-        "link" => "https://github.com/sonminh1911-ops/repository-nhom",
+        "link" => "http://localhost/BTL_LapTrinhWeb_Nhom/",
     ],
     [
         "ten"  => "[Tên bài tập hoặc dự án khác]",
